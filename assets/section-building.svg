@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="80" viewBox="0 0 360 80" role="img" aria-label="What I'm building">
+<defs>
+  <filter id="raise" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="b"/>
+    <feOffset in="b" dx="7" dy="7" result="od"/>
+    <feFlood flood-color="#050609"/>
+    <feComposite in2="od" operator="in" result="dark"/>
+    <feOffset in="b" dx="-7" dy="-7" result="ol"/>
+    <feFlood flood-color="#262b35"/>
+    <feComposite in2="ol" operator="in" result="light"/>
+    <feMerge><feMergeNode in="dark"/><feMergeNode in="light"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="small" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/>
+    <feOffset in="b" dx="3" dy="3" result="od"/>
+    <feFlood flood-color="#050609"/>
+    <feComposite in2="od" operator="in" result="dark"/>
+    <feOffset in="b" dx="-3" dy="-3" result="ol"/>
+    <feFlood flood-color="#262b35"/>
+    <feComposite in2="ol" operator="in" result="light"/>
+    <feMerge><feMergeNode in="dark"/><feMergeNode in="light"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#07080b"/><stop offset="1" stop-color="#2a2f3a"/>
+  </linearGradient>
+  <linearGradient id="well" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0e1015"/><stop offset="1" stop-color="#1a1d25"/>
+  </linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="1.6" result="g"/>
+    <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect width="360" height="80" rx="20" fill="#14161c"/>
+<circle cx="48" cy="40" r="24" fill="url(#ring)"/>
+<circle cx="48" cy="40" r="20" fill="url(#well)"/>
+<g transform="translate(37.8 29.8) scale(0.85)" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></g>
+<text x="88" y="50" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.5">What I'm building</text>
+</svg>
