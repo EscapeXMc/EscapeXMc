@@ -1,0 +1,70 @@
+<svg fill="none" viewBox="0 0 850 180" width="850" height="180" xmlns="http://w3.org">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://w3.org">
+      <style>
+        @keyframes pulseGlow {
+          0%, 100% { opacity: 0.5; }
+          50% { opacity: 1; }
+        }
+        @keyframes blink {
+          0%, 100% { opacity: 1; }
+          50% { opacity: 0; }
+        }
+        .card {
+          width: 100%;
+          height: 180px;
+          background: linear-gradient(135deg, #09090b 0%, #111827 50%, #09090b 100%);
+          border: 1px solid #27272a;
+          border-radius: 12px;
+          box-sizing: border-box;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          padding: 0 40px;
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          position: relative;
+          overflow: hidden;
+        }
+        .glow {
+          position: absolute;
+          top: -60px;
+          right: -40px;
+          width: 260px;
+          height: 260px;
+          background: radial-gradient(circle, rgba(52, 211, 153, 0.18) 0%, rgba(0, 0, 0, 0) 70%);
+          animation: pulseGlow 4s ease-in-out infinite;
+        }
+        .tag {
+          color: #34d399;
+          font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+          font-size: 13px;
+          letter-spacing: 1.5px;
+          text-transform: uppercase;
+          margin-bottom: 8px;
+        }
+        .title {
+          color: #f4f4f5;
+          font-size: 34px;
+          font-weight: 800;
+          margin: 0;
+          letter-spacing: -0.5px;
+        }
+        .cursor {
+          color: #34d399;
+          animation: blink 1s step-end infinite;
+        }
+        .subtitle {
+          color: #a1a1aa;
+          font-size: 16px;
+          margin: 8px 0 0 0;
+        }
+      </style>
+      <div class="card">
+        <div class="glow"></div>
+        <div class="tag">// EscapeXMc · Developer &amp; Modder</div>
+        <h1 class="title">Hey, I'm EscapeXMc<span class="cursor">_</span></h1>
+        <p class="subtitle">Building Minecraft clients, Fabric mods, web platforms &amp; Discord bots.</p>
+      </div>
+    </div>
+  </foreignObject>
+</svg>
