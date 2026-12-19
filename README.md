@@ -50,9 +50,9 @@
 <h2><img src="https://raw.githubusercontent.com/EscapeXMc/EscapeXMc/main/assets/section-contact.svg" alt="Contact" height="60"></h2>
 
 <p>
-  <a href="https://github.com/EscapeXMc">GitHub</a><br>
-  <a href="https://modrinth.com/user/FireXDevelopment">Modrinth</a><br>
-  <a href="https://discord.gg/nP3ZGuSBw">Discord</a>
+  <a href="https://github.com/EscapeXMc"><img src="https://img.shields.io/badge/GitHub-EDEDED?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
+  <a href="https://modrinth.com/user/FireXDevelopment"><img src="https://img.shields.io/badge/Modrinth-1bd96a?style=for-the-badge&amp;logo=modrinth&amp;logoColor=white" alt="Modrinth"></a>
+  <a href="https://discord.gg/nP3ZGuSBw"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord"></a>
 </p>
 
 </div>
