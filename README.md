@@ -12,13 +12,15 @@ Right now I'm focused on the **Isolate Client** ecosystem, lightweight gameplay 
 
 ## 🚀 &nbsp;What I'm building
 
-| Project | What it does |
-| --- | --- |
-| 🚀&nbsp;[**isolate-client**](https://github.com/EscapeXMc/isolate-client) | Free Minecraft launcher with a website download resolver and seamless client auto-updates. |
-| 🧩&nbsp;[**IsolateClientMod**](https://github.com/EscapeXMc/IsolateClientMod) | Custom Fabric mod for Minecraft `1.21.11` that integrates with Isolate Client releases. |
-| 🎒&nbsp;[**Overencumbered**](https://github.com/EscapeXMc/Overencumbered) | Java Minecraft mod adding survival inventory weight and encumbrance mechanics. |
-| ☁️&nbsp;[**lixcloud**](https://github.com/EscapeXMc/lixcloud) | Web frontend and interface for the LixCloud platform. |
-| 🎫&nbsp;**isolate-tickets-bot** | Private JavaScript Discord bot for support tickets and moderation on Isolate. |
+| Project | What it does | Stack | Status |
+| :--- | :--- | :--- | :--- |
+| 🚀&nbsp;[**isolate&#8209;client**](https://github.com/EscapeXMc/isolate-client) | Free Minecraft launcher with a website download resolver and seamless client auto-updates. | ![Launcher](https://img.shields.io/badge/Launcher-111827?style=flat-square&logo=minecraft&logoColor=white) ![Web](https://img.shields.io/badge/Web-111827?style=flat-square&logo=javascript&logoColor=white) | ![last commit](https://img.shields.io/github/last-commit/EscapeXMc/isolate-client?style=flat-square&color=34d399&label=updated) |
+| 🧩&nbsp;[**IsolateClientMod**](https://github.com/EscapeXMc/IsolateClientMod) | Fabric mod for Minecraft `1.21.11` that plugs straight into Isolate Client releases. | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Fabric](https://img.shields.io/badge/Fabric-DBD0B4?style=flat-square) | ![last commit](https://img.shields.io/github/last-commit/EscapeXMc/IsolateClientMod?style=flat-square&color=34d399&label=updated) |
+| 🎒&nbsp;[**Overencumbered**](https://github.com/EscapeXMc/Overencumbered) | Survival mod that adds inventory weight and encumbrance, so what you carry actually matters. | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Minecraft](https://img.shields.io/badge/Minecraft-62B47A?style=flat-square&logo=minecraft&logoColor=white) | ![last commit](https://img.shields.io/github/last-commit/EscapeXMc/Overencumbered?style=flat-square&color=34d399&label=updated) |
+| ☁️&nbsp;[**lixcloud**](https://github.com/EscapeXMc/lixcloud) | Web frontend for the LixCloud platform. | ![Web](https://img.shields.io/badge/Web-111827?style=flat-square&logo=html5&logoColor=white) | ![last commit](https://img.shields.io/github/last-commit/EscapeXMc/lixcloud?style=flat-square&color=34d399&label=updated) |
+| 🎫&nbsp;**isolate&#8209;tickets&#8209;bot** | Discord bot that runs support tickets and moderation for the Isolate server. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white) | ![private](https://img.shields.io/badge/private-27272a?style=flat-square&logo=github&logoColor=white) |
+
+> 🧪 &nbsp;Everything above feeds the **Isolate Client** ecosystem: launcher, mod and bot all ship together.
 
 &nbsp;
 
